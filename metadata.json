@@ -1,0 +1,6 @@
+{
+  "name": "Rues du Havre",
+  "description": "Carte interactive et quiz d'apprentissage des rues du Havre pour les sapeurs-pompiers. Fonctionne hors ligne et s'installe sur mobile et ordinateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
